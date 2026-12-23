@@ -7,11 +7,11 @@
 
 - 🔭 I’m currently working on [Mart](https://github.com/Mohmmad786/mart)
 
-- 🌱 I’m currently learning **Software Development, Ethical Hacking**
+- 📖 I’m currently learning **Software Development, Ethical Hacking**
 
-- 👯 I’m looking to collaborate on [Mart](https://github.com/Mohmmad786/mart)
+- 🎀 I’m looking to collaborate on [Mart](https://github.com/Mohmmad786/mart)
 
-- 👨‍💻 All of my projects are available at [https://mohmmad786.github.io/portfolio/](https://mohmmad786.github.io/portfolio/)
+- 💻 All of my projects are available at [https://mohmmad786.github.io/portfolio/](https://mohmmad786.github.io/portfolio/)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
