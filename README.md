@@ -1,9 +1,7 @@
 <h1 align="center">Hi 🎉, I'm Mohammad</h1>
 <h3 align="center">A passionate Developer & Ethical Hacker</h3>
 
-< align="left"> <img src="<img width="320" height="180" alt="HackerManAtComputerGIF" src="https://github.com/user-attachments/assets/98538c86-37ae-4420-b46b-d6c60b9f1158"/> alt="mohmmad786" /> 
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mohmmad786" alt="mohmmad786" /></a> </p>
+<img width="320" height="180" alt="HackerManAtComputerGIF" src="https://github.com/user-attachments/assets/98538c86-37ae-4420-b46b-d6c60b9f1158"/>
 
 - 🔭 I’m currently working on [Mart](https://github.com/Mohmmad786/mart)
 
